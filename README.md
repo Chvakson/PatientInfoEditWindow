@@ -1,14 +1,22 @@
 # PatientInfoEditWindow
 
-Учебное WPF-окно «Данные о пациенте» (`PatientConsole`): форма ввода с валидацией обязательных полей.
+Учебное WPF-окно «Данные о пациенте» с валидацией обязательных полей.
 
-Поля: койка, ФИО, пол, вес, рост, дата рождения (с авторасчётом возраста), группа крови, Rh и др. Ошибки подсвечиваются красной рамкой; при успешной проверке — сообщение «Все ОК!».
+<!-- ![PatientInfoEditWindow](docs/screenshot.png) -->
+
+> 📷 **Скриншот:** UI-превью в git нет (есть только иконка предупреждения `Warning red.svg`). Запустите приложение на Windows, снимите окно формы и положите в `docs/screenshot.png`.
+
+## Поля формы
+
+Койка, ФИО, пол, вес, рост, дата рождения (возраст считается автоматически), группа крови, Rh и др. Ошибки — красная рамка; при успехе — «Все ОК!».
 
 ## Стек
 
-- .NET 7 (`net7.0-windows`)
-- WPF (+ `WindowsFormsHost` для даты)
-- LanguageExt.Core
+| | |
+| --- | --- |
+| TFM | `net7.0-windows` |
+| UI | WPF (+ `WindowsFormsHost` для даты) |
+| Прочее | LanguageExt.Core |
 
 ## Запуск
 
@@ -18,4 +26,4 @@
 dotnet run --project PatientConsole.csproj
 ```
 
-или откройте `PatientConsole_1_0.sln` в Visual Studio.
+Или `PatientConsole_1_0.sln` в Visual Studio.
